@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of children in mother-child pairs (Zhao 2022)",
+  "description": "Continuous-wave fNIRS recordings from 30 three-year-old children collected in a mother-child pair study, with a focus on a delay of gratification task. The data were converted to BIDS-NIRS (SNIRF) from a public figshare release, and contain raw intensity at 760 and 850 nm with stimulus events, totalling about 7.7 hours of recording.",
+  "methods_description": "Raw continuous-wave fNIRS intensity (760 and 850 nm) was originally stored as Homer .nirs files and converted to SNIRF 1.1 without filtering, resampling or rescaling. Stimulus onsets were written to events.tsv, and optode positions were kept as stored in the source files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Zhao, Hui": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "delay of gratification"
+    },
+    {
+      "term": "mother-child pairs"
+    },
+    {
+      "term": "early childhood"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.19722385.v1",
@@ -21,45 +48,24 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "mother-child pairs_child data (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "199 MB (31 files)"
+    "396 MB (61 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".nirs",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children collected in a mother-child study of delay of gratification. Raw continuous-wave intensity data at 760 and 850 nm were converted from Homer .nirs files to BIDS-NIRS (SNIRF), totaling about 7.7 hours of recording with stimulus events. It is a BIDS conversion of the original figshare release.",
-  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm). Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Optode positions were kept as stored in the source files, and stimulus onsets were written to events.tsv.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "delay of gratification"
-    },
-    {
-      "term": "early childhood"
-    },
-    {
-      "term": "mother-child pairs"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "25b3e21ad84572df454e0a7812d599a057c559c2f66e9dba7ee18490a0fc6816"
+  "source_hash": "f7f7784b43ee31b8a7de957b86ebfe5d8dd949a85864c07149d048990ac9033e"
 }

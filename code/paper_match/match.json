@@ -1,0 +1,82 @@
+{
+ "nm": "nm000697",
+ "written_utc": "2026-11-08T16:59:05Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000697",
+  "branch": "main",
+  "sha": "1ad23b19f53467e6a2b14175b27f70723ffbf346",
+  "commit_date": "2026-11-05T16:35:49+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:44:13Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.6084/m9.figshare.19722385.v1",
+  "title": "mother-child pairs_child data",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722385.v1",
+  "indexed_text": "text/nm000697__9.txt",
+  "kind": "repository-record",
+  "first_author": "Zhao, Hui",
+  "year": 2022,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000697.txt",
+  "meta": "text/nm000697.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "figshare record 'mother-child pairs_child data' (one-line description)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.6084/m9.figshare.19722385.v1",
+    "quote": "3-year-old chilren's delay of gratification fNIRS data",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722385.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.19722385.v1; record > description (Abstract), paragraph 4 of text/nm000697__9.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Zhao, Hui",
+    "deposit": "Authors: Zhao, Hui"
+   }
+  ],
+  "note": "repository record only"
+ },
+ "fields": [
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "children",
+    "quote": "3-year-old chilren's delay of gratification fNIRS data",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.19722385.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.19722385.v1; record > description (Abstract), paragraph 4 of text/nm000697__9.txt]"
+   },
+   "verdict": "fill",
+   "note": "3-year-old children (child side of mother-child pairs)"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS of children in mother-child pairs (Zhao 2022)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

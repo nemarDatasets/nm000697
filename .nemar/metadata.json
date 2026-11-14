@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of children in mother-child pairs (Zhao 2022)",
-  "description": "Continuous-wave fNIRS recordings from 30 three-year-old children collected in a mother-child pair study, with a focus on a delay of gratification task. The data were converted to BIDS-NIRS (SNIRF) from a public figshare release, and contain raw intensity at 760 and 850 nm with stimulus events, totalling about 7.7 hours of recording.",
-  "methods_description": "Raw continuous-wave fNIRS intensity (760 and 850 nm) was originally stored as Homer .nirs files and converted to SNIRF 1.1 without filtering, resampling or rescaling. Stimulus onsets were written to events.tsv, and optode positions were kept as stored in the source files.",
+  "title": "fNIRS of young children during a delay-of-gratification task, child recordings of mother-child dyads (Zhao 2022)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child side of mother-child dyads. The data are continuous-wave raw intensity recordings at 760 and 850 nm, converted to BIDS-NIRS in SNIRF format, with stimulus events and optode positions. The total recording duration is about 7.7 hours.",
+  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) and stored as Homer .nirs files. These were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were carried over as events, and optode positions were kept as stored in the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,18 +17,18 @@
       "term": "delay of gratification"
     },
     {
-      "term": "mother-child pairs"
-    },
-    {
       "term": "early childhood"
     },
     {
-      "term": "SNIRF"
+      "term": "mother-child dyads"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -67,5 +67,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "f7f7784b43ee31b8a7de957b86ebfe5d8dd949a85864c07149d048990ac9033e"
+  "source_hash": "c46601d48ba3b72040604e5f4bd7989fecd1e05d1964b6f6e3c9036a3e0ae1ce"
 }

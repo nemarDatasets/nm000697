@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of young children during a delay-of-gratification task, child recordings of mother-child dyads (Zhao 2022)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task. The recordings are the child portion of mother-child dyad data. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave raw intensity at 760 and 850 nm and event markers for each run.",
-  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) from young children during a delay-of-gratification task. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Optode positions were kept as stored in the source files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task. The children were recorded as part of mother-child dyads. Data are continuous-wave raw intensity at 760 and 850 nm, converted from Homer .nirs files to BIDS-NIRS (SNIRF format).",
+  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) from young children during a delay-of-gratification task. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, and stimulus onsets were stored as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,18 +17,13 @@
       "term": "delay of gratification"
     },
     {
-      "term": "young children"
+      "term": "early childhood"
     },
     {
       "term": "mother-child dyads"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "self-regulation"
+      "term": "self-control"
     }
   ],
   "related_identifiers": [
@@ -67,5 +62,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "3e436f57665cbe89831f674d657fd1f8f5b70fdfda451d7148507c9943d49812"
+  "source_hash": "3f7e514866b6d2dcdf48be2a677a61618354fa0561de2c4a49769347b603d393"
 }

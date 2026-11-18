@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of young children during a delay-of-gratification task, child recordings of mother-child dyads (Zhao 2022)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child side of mother-child dyads. The data are continuous-wave raw intensity recordings at 760 and 850 nm, converted to BIDS-NIRS in SNIRF format, with stimulus events and optode positions. The total recording duration is about 7.7 hours.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child portion of mother-child dyad recordings. Continuous-wave raw intensity data at 760 and 850 nm were converted from Homer .nirs files to BIDS-NIRS (SNIRF format). The dataset includes about 7.7 hours of recordings and stimulus event markers.",
   "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) and stored as Homer .nirs files. These were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were carried over as events, and optode positions were kept as stored in the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -20,12 +20,7 @@
       "term": "early childhood"
     },
     {
-      "term": "mother-child dyads"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "mother-child dyad"
     },
     {
       "term": "SNIRF"
@@ -67,5 +62,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "c46601d48ba3b72040604e5f4bd7989fecd1e05d1964b6f6e3c9036a3e0ae1ce"
+  "source_hash": "be8df12601c086e8043667c3d2b7e10a9e602136e22e23fd6a8b9909acd2df9c"
 }

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mother-child pairs_child data (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child portion of mother-child dyad recordings. The continuous-wave raw intensity data (760 and 850 nm) were converted from Homer .nirs files to BIDS-NIRS (SNIRF format), with task events included. It is a NEMAR copy of a public figshare release.",
-  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) from young children during a delay-of-gratification task. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, with stimulus onsets written to events.tsv.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task. It is the child portion of a mother-child dyad study. Continuous-wave raw intensity data at 760 and 850 nm are provided in BIDS-NIRS format (SNIRF), converted from Homer .nirs files, with task events.",
+  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) from 30 children, 7.7 hours in total. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and stimulus onsets were written to events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,16 +17,18 @@
       "term": "delay of gratification"
     },
     {
-      "term": "early childhood"
+      "term": "young children"
+    },
+    {
+      "term": "observational learning"
     },
     {
       "term": "mother-child dyads"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -43,6 +45,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000697",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1093/cercor/bhac484",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -66,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4f0f33e605507996b424a5ed5bdd8e22040367255434e50db6022211d4dcef7a"
+  "source_hash": "ab17d2ef67cf0bc2903c509b1ffa5af5dab3aed0789daa50948df4e4e387734e"
 }

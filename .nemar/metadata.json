@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "mother-child pairs_child data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 3-year-old children performing a delay-of-gratification task, collected as the child portion of a mother-child dyad study. The release contains continuous-wave raw intensity data at 760 and 850 nm from 30 children (about 7.7 hours in total), converted to BIDS-NIRS in SNIRF format with stimulus events.",
-  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) from 30 young children. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Optode positions from the source files were retained, and events were taken from the stimulus onsets.",
+  "title": "mother-child pairs_child data (Zhao, 2022)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child portion of a mother-child dyad study. Raw continuous-wave intensity data (760 and 850 nm) were converted from Homer .nirs files to BIDS-NIRS (SNIRF format). The data support research on observational learning and the neural basis of delayed gratification in early childhood.",
+  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) during a delay-of-gratification task in young children. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling; stimulus onsets were stored as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,6 +17,9 @@
       "term": "delay of gratification"
     },
     {
+      "term": "observational learning"
+    },
+    {
       "term": "early childhood"
     },
     {
@@ -26,9 +29,6 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "abf437d8ddc176b8b24f6d7f85ffe00be49cfd8733b1e5996aa4779c11d86db6"
+  "source_hash": "accc8c8a0af773694ab5785704ce96fd1c657e9243237ab2a4c86a5329e318a6"
 }

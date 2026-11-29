@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "mother-child pairs_child data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child portion of a mother-child dyad study. Continuous-wave intensity data at 760 and 850 nm were converted from Homer .nirs files to BIDS-NIRS (SNIRF), totalling about 7.7 hours of recording with 1152 events.",
-  "methods_description": "Continuous-wave fNIRS (wavelengths 760 and 850 nm) recorded from young children during a delay-of-gratification task. Original Homer .nirs raw intensity files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, and optode positions were retained as stored in the source files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 3-year-old children performing a delay-of-gratification task, collected as the child portion of a mother-child dyad study. The release contains continuous-wave raw intensity data at 760 and 850 nm from 30 children (about 7.7 hours in total), converted to BIDS-NIRS in SNIRF format with stimulus events.",
+  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) from 30 young children. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Optode positions from the source files were retained, and events were taken from the stimulus onsets.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,18 +14,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "delay of gratification"
     },
     {
-      "term": "delay of gratification"
+      "term": "early childhood"
     },
     {
       "term": "mother-child dyads"
     },
     {
-      "term": "early childhood"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "SNIRF"
@@ -50,7 +50,7 @@
     {
       "identifier": "10.1093/cercor/bhac484",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -65,7 +65,6 @@
     ".json",
     ".md",
     ".nirs",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -73,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "545a46027390deb0fe0df68823754213a7a3e34e6ad88192b71b1091298afa78"
+  "source_hash": "abf437d8ddc176b8b24f6d7f85ffe00be49cfd8733b1e5996aa4779c11d86db6"
 }

@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "mother-child pairs_child data (Zhao, 2022)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child portion of a mother-child dyad study. Raw continuous-wave intensity data (760 and 850 nm) were converted from Homer .nirs files to BIDS-NIRS (SNIRF format). The data support research on observational learning and the neural basis of delayed gratification in early childhood.",
-  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) during a delay-of-gratification task in young children. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling; stimulus onsets were stored as events.",
+  "title": "mother-child pairs_child data",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task. It is the child portion of a mother-child dyad study, converted to BIDS-NIRS (SNIRF) from a public figshare release. The recordings are continuous-wave raw intensity at 760 and 850 nm, with stimulus events for each run.",
+  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) at about 10.17 Hz. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Written informed consent was obtained from the mothers, and the study protocol was approved by an institutional review board.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,7 @@
       "term": "observational learning"
     },
     {
-      "term": "early childhood"
+      "term": "young children"
     },
     {
       "term": "mother-child dyads"
@@ -72,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "accc8c8a0af773694ab5785704ce96fd1c657e9243237ab2a4c86a5329e318a6"
+  "source_hash": "da12af18235fe6851b5c1b1a70f128c9b6cb67c51f26e4b7daf72744c216354d"
 }

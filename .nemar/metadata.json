@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "mother-child pairs_child data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task. It is the child portion of a mother-child dyad study, converted to BIDS-NIRS (SNIRF) from a public figshare release. The recordings are continuous-wave raw intensity at 760 and 850 nm, with stimulus events for each run.",
-  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) at about 10.17 Hz. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Written informed consent was obtained from the mothers, and the study protocol was approved by an institutional review board.",
+  "title": "Mother-child pairs: child data",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, forming the child portion of a mother-child dyad study. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave raw intensity at 760 and 850 nm. The associated publication examines the neurocomputational mechanisms of young children's observational learning of delayed gratification.",
+  "methods_description": "Continuous-wave fNIRS (wavelengths 760 and 850 nm, sampling rate about 10.17 Hz) was recorded from 30 children. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and event onsets were taken from the stimulus markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,15 +20,15 @@
       "term": "observational learning"
     },
     {
-      "term": "young children"
+      "term": "early childhood"
     },
     {
       "term": "mother-child dyads"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Child, Preschool",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002675"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "da12af18235fe6851b5c1b1a70f128c9b6cb67c51f26e4b7daf72744c216354d"
+  "source_hash": "a418823d7c69733a4960e3f653171b02e33cca472ebb9fb24d8c8f5b43383974"
 }

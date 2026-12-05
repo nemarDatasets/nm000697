@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: child data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child portion of a mother-child dyad study. Data are continuous-wave raw intensity recordings at 760 and 850 nm, converted from Homer .nirs files to BIDS-NIRS (SNIRF) without altering the signal. The dataset supports research on the neural mechanisms of observational learning of delayed gratification in early childhood.",
-  "methods_description": "Continuous-wave fNIRS (760 and 850 nm, about 10.17 Hz sampling) was recorded from 30 young children during a delay-of-gratification task. Original Homer .nirs files were converted to SNIRF 1.1 with raw intensity, stimulus onsets and optode positions preserved. No filtering, resampling or rescaling was applied.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child portion of mother-child dyads. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with raw continuous-wave intensity at 760 and 850 nm sampled at about 10.17 Hz. The data support research on the neural mechanisms of observational learning of delayed gratification in young children.",
+  "methods_description": "fNIRS continuous-wave recordings (760 and 850 nm, ~10.17 Hz) from 30 children, originally stored as Homer .nirs files and converted to SNIRF 1.1 without filtering, resampling, or rescaling. Optode positions from the source files were retained, and events were taken from the stimulus markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,7 @@
       "term": "observational learning"
     },
     {
-      "term": "early childhood"
+      "term": "child development"
     },
     {
       "term": "mother-child dyads"
@@ -72,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e95f510a9ff27ad3b01d4e87a30e5ceeb7844b76c0fc61a52de35e359aa96f46"
+  "source_hash": "9a63e97d77f195d5d06a7a3793d02f9314266aec75bd324696d977297cd7a71b"
 }

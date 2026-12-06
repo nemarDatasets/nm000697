@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: child data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child portion of mother-child dyads. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with raw continuous-wave intensity at 760 and 850 nm sampled at about 10.17 Hz. The data support research on the neural mechanisms of observational learning of delayed gratification in young children.",
-  "methods_description": "fNIRS continuous-wave recordings (760 and 850 nm, ~10.17 Hz) from 30 children, originally stored as Homer .nirs files and converted to SNIRF 1.1 without filtering, resampling, or rescaling. Optode positions from the source files were retained, and events were taken from the stimulus markers.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task in mother-child dyads. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with signal-identical raw continuous-wave intensity data at two wavelengths (760 and 850 nm). The data accompany a study of the neurocomputational mechanisms of young children's observational learning of delayed gratification.",
+  "methods_description": "fNIRS continuous-wave recordings (760 and 850 nm, about 10.17 Hz sampling) were collected from young children during a delay-of-gratification task. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and optode positions were kept as stored in the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,7 @@
       "term": "observational learning"
     },
     {
-      "term": "child development"
+      "term": "early childhood"
     },
     {
       "term": "mother-child dyads"
@@ -72,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9a63e97d77f195d5d06a7a3793d02f9314266aec75bd324696d977297cd7a71b"
+  "source_hash": "071714e734cf994d83678a77a4e56748d4f97956e2120e16a971b1fb43472643"
 }

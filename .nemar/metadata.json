@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: child data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task in mother-child dyads. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with signal-identical raw continuous-wave intensity data at two wavelengths (760 and 850 nm). The data accompany a study of the neurocomputational mechanisms of young children's observational learning of delayed gratification.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task in mother-child dyads. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with raw continuous-wave intensity data at two wavelengths (760 and 850 nm). The data accompany a study of the neurocomputational mechanisms of young children's observational learning of delayed gratification.",
   "methods_description": "fNIRS continuous-wave recordings (760 and 850 nm, about 10.17 Hz sampling) were collected from young children during a delay-of-gratification task. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and optode positions were kept as stored in the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",

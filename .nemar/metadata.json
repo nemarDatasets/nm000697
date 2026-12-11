@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: child data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task in mother-child dyads. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with raw continuous-wave intensity data at two wavelengths (760 and 850 nm). The data accompany a study of the neurocomputational mechanisms of young children's observational learning of delayed gratification.",
-  "methods_description": "fNIRS continuous-wave recordings (760 and 850 nm, about 10.17 Hz sampling) were collected from young children during a delay-of-gratification task. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and optode positions were kept as stored in the source files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 3-year-old children performing a delay-of-gratification task, collected as the child data of mother-child dyads. It includes 30 children's recordings (about 7.7 hours in total) acquired at two wavelengths (760 and 850 nm). The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release linked to a study of young children's observational learning of delayed gratification.",
+  "methods_description": "Continuous-wave fNIRS recorded raw intensity at 760 and 850 nm with a sampling rate of about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and stimulus onsets were stored as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,15 +20,13 @@
       "term": "observational learning"
     },
     {
-      "term": "early childhood"
-    },
-    {
       "term": "mother-child dyads"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "early childhood"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -62,6 +60,7 @@
     "396 MB (61 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".nirs",
@@ -72,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "071714e734cf994d83678a77a4e56748d4f97956e2120e16a971b1fb43472643"
+  "source_hash": "0c8205e9d8e382f7b0f1f241b4577380376b6bb38f83304dfaca68d1eb9328b7"
 }

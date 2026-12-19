@@ -1,4 +1,4 @@
-1.0.22 2026-12-12
+1.0.22 2026-12-19
   - Scrubbed internal/boilerplate wording in CHANGES (L55/L69/L92 per #772/#784) while keeping #734 Rule 3 metadata, SourceDatasets Version="1", BNU ethics approval context, and .gitattributes.
   - Version in dataset_description.json set to 1.0.22 (was 1.0.21).
 
@@ -105,3 +105,4 @@
 
 1.0.0 2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
+  - Documented task-unknown limitation in README per reviewer feedback.

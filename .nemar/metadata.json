@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: child data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task, collected as the child side of mother-child dyads. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with continuous-wave intensity at 760 and 850 nm and task events. The data support research on observational learning of delayed gratification in young children.",
-  "methods_description": "fNIRS continuous-wave raw intensity was recorded at 760 and 850 nm with a sampling rate of about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and optode positions were retained as stored in the source files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children performing a delay-of-gratification task. It is the child subset of a mother-child pairs study on observational learning. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release, with raw continuous-wave intensity at 760 and 850 nm.",
+  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 760 and 850 nm with a sampling rate of about 10.17 Hz. The original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Stimulus onsets were converted to events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,10 @@
       "term": "observational learning"
     },
     {
-      "term": "mother-child dyads"
+      "term": "children"
     },
     {
-      "term": "early childhood"
+      "term": "mother-child dyads"
     },
     {
       "term": "SNIRF"
@@ -71,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d6ad690333b9ab317c8093023782de9dceaa71b82819aaa32f4df891ce032379"
+  "source_hash": "73ad2aa04f5f90881ee17dc284cc3f6c6890e2c25afdafd9e05157b7193994df"
 }

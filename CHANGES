@@ -1,3 +1,6 @@
+1.0.24	2026-12-20
+	- Scrubbed internal strings from sourcedata/paper/ and sourcedata/README and listed all 4 files under derivatives/neuralreport/ in README File Layout.
+
 1.0.23	2026-12-20
 	- Scrubbed personal e-mails, local/cluster paths, personal GitHub URLs, personal names, and external NEMAR record IDs from code/ files in place.
 	- Updated README with explicit per-recording channel count (88 channels per recording at 10.1725 Hz), File Layout, and derivatives/neuralreport description.

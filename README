@@ -94,5 +94,5 @@ The 30 fNIRS recordings in this child subset are labeled `task-unknown` because 
 - `sub-F014/` through `sub-F091/` (30 participants): per-participant `nirs/` directories containing `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (88 `NIRSCWAMPLITUDE` channels per recording at 10.1725 Hz).
 - `sourcedata/`: upstream `.nirs` source files, `sourcedata/README`, `sourcedata/LICENCE-source.txt`, and `sourcedata/paper/`.
 - `code/`: conversion, QC, and documentation scripts (with workstation paths and personal contact details replaced by placeholders).
-- `derivatives/neuralreport/`: automated BIDS quality-control summary (`report.html` and `summary.json`) generated for the 30 SNIRF recordings.
+- `derivatives/neuralreport/`: 4-file automated BIDS quality-control summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`) generated for the 30 SNIRF recordings.
 - Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-unknown_events.json`, `CHANGES`, `LICENSE`, and `README`.

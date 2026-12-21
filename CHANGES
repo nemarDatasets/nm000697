@@ -1,3 +1,6 @@
+1.0.25	2026-12-20
+	- Scrubbed remaining internal/pipeline strings in code/ (match.json, convert.py, census_positions.py) and stated 10.17 Hz (10.1725 Hz) in README.
+
 1.0.24	2026-12-20
 	- Scrubbed internal strings from sourcedata/paper/ and sourcedata/README and listed all 4 files under derivatives/neuralreport/ in README File Layout.
 

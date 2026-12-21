@@ -1,4 +1,4 @@
-# Review packet: figshare_19722385
+# Review packet: dataset_19722385
 
 - cid: figshare:19722385 | family: homer_nirs | census format: nirs | device: unknown | licence: CC-BY-4.0 | census hours 7.74 | census participants 30
 - BIDS tree: <PATH_TO_DATA>
@@ -8,7 +8,7 @@
 ## Gate report
 ```json
 {
- "id": "figshare_19722385",
+ "id": "dataset_19722385",
  "validator": {
   "rc": 0,
   "errors": 0,
@@ -108,10 +108,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "BIDS-NIRS converter",
       "Version": "4efc8a880f",
       "CodeURL": "<CONVERTER_REPO_URL>",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [

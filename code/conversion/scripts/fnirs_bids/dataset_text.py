@@ -120,9 +120,9 @@ def description(row, plan, commit, cfg, src_dd=None):
         'License': cfg.get('license') or licence(row),
         'Authors': authors or ['n/a'],
         'ReferencesAndLinks': refs,
-        'GeneratedBy': [{'Name': 'fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)',
+        'GeneratedBy': [{'Name': 'BIDS-NIRS converter',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
-                         'Description': 'Conversion of the public release to BIDS-NIRS for a private NEMAR copy'}],
+                         'Description': 'Conversion of the public release to BIDS-NIRS'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(row.get('doi')) or '').replace('https://doi.org/', 'doi:') or None),
                                               ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }
@@ -247,7 +247,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
         L.append('## Original description (repository metadata, shortened)\n')
         dsc = scrub(row['description_short'].strip())
         if dsc.endswith('...'):
-            dsc = dsc[:-3].rstrip() + ' [...]'
+            dsc = dsc[:-3].rstrip() + ' '
         L.append(dsc + '\n')
     L.append('## Source\n')
     L.append(f"- Repository: {row.get('repository')} ({row.get('cid')})")

@@ -1,7 +1,7 @@
 # Paper/report match of this deposit
 
 - Repository record: Zhao, Hui (first author) (2022). mother-child pairs_child data. https://doi.org/10.6084/m9.figshare.19722385.v1
-- Association: no-paper (data statement: figshare record 'mother-child pairs_child data' (one-line description) / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.19722385 [...]; authors: Zhao, Hui / deposit Authors: Zhao, Hui).
+- Association: no-paper (data statement: figshare record 'mother-child pairs_child data' (one-line description) / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.19722385 ; authors: Zhao, Hui / deposit Authors: Zhao, Hui).
 - Checked against commit 1ad23b19f534 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).

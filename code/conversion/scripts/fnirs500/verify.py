@@ -20,7 +20,7 @@ import urllib.parse
 import zlib
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import http, jget, log, Publisher, fnirs_match, ext_of, strip_html, read_jsonl, STATS, WORK, R5  # noqa: E402
+from common import http, jget, log, Publisher, fnirs_match, ext_of, strip_html, read_jsonl, STATS, WORK, DATA_DIR  # noqa: E402
 
 R = '<PATH_TO_DATA>'
 GROUPS = ['zenodo', 'figshare', 'osf', 'dryad', 'dataverse', 'mendeley', 'openneuro', 'dandi', 'hf', 'physionet',
@@ -88,7 +88,7 @@ def build(out):
                     add(cid, tag + ':' + (row.get('name') or row.get('loader') or ''),
                         title=row.get('dataset') or row.get('name') or '', doi=row.get('doi', ''), url=row.get('source', ''),
                         participants=row.get('participants'))
-    # previous lane: all relevant non-gold extra rows + literature candidates
+    # previous step: all relevant non-gold extra rows + literature candidates
     for row in csv.DictReader(open(f'{R}/qc/extra_interim6.tsv'), delimiter='\t'):
         cid = norm_id(row['source'], row['id'], row.get('doi'))
         add(cid, f"prev:{row['tier']}:{row['label']}", title=row['title'], doi=row.get('doi'), license=row.get('license'),
@@ -99,7 +99,7 @@ def build(out):
         add(norm_id('', ident), 'prevlit', title=row.get('deposit_title') or row.get('paper_title', ''), url=row.get('url', ''),
             paper_titles=[row.get('paper_title', '')])
     # new harvests
-    zrecs = read_jsonl(f'{R5}/zenodo/harvest/records.jsonl') + read_jsonl(f'{R5}/zenodo/harvest/records2.jsonl')
+    zrecs = read_jsonl(f'{DATA_DIR}/zenodo/harvest/records.jsonl') + read_jsonl(f'{DATA_DIR}/zenodo/harvest/records2.jsonl')
     for r in zrecs:
         if 'fnirs_ok' not in r:       # partial file published before the harvest's final prefilter
             r['fnirs_ok'] = fnirs_match(r['title'], r['description'], ' '.join(str(k) for k in r.get('keywords') or []))[0]
@@ -109,7 +109,7 @@ def build(out):
                 license=r.get('license'), conceptrecid=r.get('conceptrecid'), access=r.get('access_right'),
                 files=[{'name': f['key'], 'size': f['size'], 'checksum': f['checksum']} for f in r['files']],
                 keywords=r.get('keywords'), related=r.get('related'), creators=r.get('creators'), rtype=r.get('resource_type'))
-    for fn in glob.glob(f'{R5}/harvest/*.records.jsonl'):
+    for fn in glob.glob(f'{DATA_DIR}/harvest/*.records.jsonl'):
         src = os.path.basename(fn).split('.')[0]
         if src.startswith('figshare'):
             src = 'figshare'
@@ -130,7 +130,7 @@ def build(out):
                 embargo=r.get('embargo') or r.get('is_embargoed'), gated=r.get('gated'), species=r.get('species'),
                 access=r.get('access'), articles=r.get('articles'))
     # GitHub code search (gh, read-only): repos holding fNIRS signal files
-    for fn in glob.glob(f'{R5}/harvest/github_code/*.json'):
+    for fn in glob.glob(f'{DATA_DIR}/harvest/github_code/*.json'):
         try:
             j = json.load(open(fn))
         except Exception:  # noqa: BLE001
@@ -145,7 +145,7 @@ def build(out):
             if len(c['code_paths']) < 200:
                 c['code_paths'].append(it.get('path'))
     # literature 500 leads (data-availability URLs of OA fNIRS papers)
-    lt = f'{R5}/literature/leads.tsv'
+    lt = f'{DATA_DIR}/literature/leads.tsv'
     if os.path.exists(lt):
         for row in csv.DictReader(open(lt), delimiter='\t'):
             ident = row.get('identity') or ''
@@ -249,7 +249,7 @@ def L_osf(c):
     nid = c['cid'].split(':', 1)[1]
     files, err, n = [], None, 0
     meta, st = {}, None
-    # api.osf.io is throttled to ~100 anonymous requests/hour (1103 lane: 36 s/request); metadata comes from
+    # api.osf.io is throttled to ~100 anonymous requests/hour (mirror check: 36 s/request); metadata comes from
     # DataCite/SHARE, so only the WaterButler file service (files.osf.io) is called here.
     # WaterButler (files.osf.io) folder listing, recursive (osfstorage only)
     stack = [f'https://files.osf.io/v1/resources/{nid}/providers/osfstorage/?meta=']
@@ -515,7 +515,7 @@ def L_nemar(land):
         return None
     v = re.search(r'[?&]v=(v\d+(?:\.\d+)*)', land)
     ref = v.group(1) if v else 'HEAD'
-    st, j, d = jget(f'https://api.github.com/repos/nemarDatasets/{nm.group(1)}/git/trees/{ref}?recursive=1', interval=65.0)
+    st, j, d = jget(f'https://api.github.com/repos/{org}/{nm.group(1)}/git/trees/{ref}?recursive=1', interval=65.0)
     if st == 200 and isinstance(j, dict):
         return {'status': 200, 'nemar_id': nm.group(1), 'nemar_ref': ref, 'access': 'open',
                 'files': [{'name': x['path'], 'size': x.get('size')} for x in j.get('tree') or [] if x.get('type') == 'blob']}

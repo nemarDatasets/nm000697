@@ -1,4 +1,4 @@
-"""Shared helpers for the fNIRS conversion (<REDACTED> only; stdlib only).
+"""Shared helpers for the fNIRS conversion (cluster only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
   (<PATH_TO_WORK>, gzip JSON per request) that is published to filesystem as new tar files every few minutes.
@@ -20,10 +20,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-fnirs500/0.1 (mailto:curator@example.org)'
+UA = 'nirs-catalog/0.1 (contact-removed)'
 WORK = os.environ.get('WORK_LOCAL', '/work')
 CACHE = os.path.join(WORK, 'cache')
-R5 = os.environ.get('R5', '<PATH_TO_DATA>')
+DATA_DIR = os.environ.get('DATA_DIR', '<PATH_TO_DATA>')
 JOB = os.environ.get('JOB_NAME', 'local')
 os.makedirs(CACHE, exist_ok=True)
 
@@ -150,13 +150,13 @@ def jget(url, **kw):
 class Publisher:
     """Copies pod-local outputs to filesystem every `every` seconds (new files only, atomic rename)."""
 
-    def __init__(self, local_out, ceph_out, every=300):
-        self.local_out, self.ceph_out, self.every = local_out, ceph_out, every
+    def __init__(self, local_out, remote_out, every=300):
+        self.local_out, self.remote_out, self.every = local_out, remote_out, every
         self.last = time.time()
         self.n = 0
         self.cache_seen = set()
         os.makedirs(local_out, exist_ok=True)
-        os.makedirs(ceph_out, exist_ok=True)
+        os.makedirs(remote_out, exist_ok=True)
 
     def maybe(self, force=False):
         if not force and time.time() - self.last < self.every:
@@ -165,7 +165,7 @@ class Publisher:
         for fn in os.listdir(self.local_out):
             src = os.path.join(self.local_out, fn)
             if os.path.isfile(src):
-                dst = os.path.join(self.ceph_out, fn)
+                dst = os.path.join(self.remote_out, fn)
                 shutil.copyfile(src, dst + '.part')
                 os.replace(dst + '.part', dst)
         new = []
@@ -174,7 +174,7 @@ class Publisher:
                 if fn.endswith('.json.gz') and fn not in self.cache_seen:
                     new.append(os.path.join(root, fn))
         if new:
-            cdir = os.path.join(R5, 'cache')
+            cdir = os.path.join(DATA_DIR, 'cache')
             os.makedirs(cdir, exist_ok=True)
             self.n += 1
             dst = os.path.join(cdir, f'{JOB}-{self.n:04d}.tar')
@@ -183,14 +183,14 @@ class Publisher:
                     t.add(f, arcname=os.path.relpath(f, CACHE))
             os.replace(dst + '.part', dst)
             self.cache_seen.update(os.path.basename(f) for f in new)
-        with open(os.path.join(self.ceph_out, f'stats-{JOB}.json.part'), 'w') as f:
+        with open(os.path.join(self.remote_out, f'stats-{JOB}.json.part'), 'w') as f:
             json.dump({**STATS, 'time': time.strftime('%FT%TZ', time.gmtime())}, f, indent=1)
-        os.replace(os.path.join(self.ceph_out, f'stats-{JOB}.json.part'), os.path.join(self.ceph_out, f'stats-{JOB}.json'))
+        os.replace(os.path.join(self.remote_out, f'stats-{JOB}.json.part'), os.path.join(self.remote_out, f'stats-{JOB}.json'))
 
 
 def restore_cache(prefixes=()):
     """Unpack earlier published cache tars (optionally only those whose name starts with a prefix)."""
-    cdir = os.path.join(R5, 'cache')
+    cdir = os.path.join(DATA_DIR, 'cache')
     if not os.path.isdir(cdir):
         return 0
     n = 0
@@ -211,7 +211,7 @@ _PROFILE = None
 def fnirs_profile():
     global _PROFILE
     if _PROFILE is None:
-        snap = os.environ.get('SNAP')
+        snap = os.environ.get('VER')
         if snap and snap not in sys.path:
             sys.path.insert(0, snap)
         from harness.systematic_review import modality  # noqa: E402

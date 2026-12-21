@@ -1,10 +1,10 @@
 """Convert one census fNIRS dataset to BIDS-NIRS (BIDS 1.10).
 
-Usage (inside a <REDACTED>):
+Usage (inside a cluster):
   python -m fnirs_bids.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 
-Inputs: R6/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
+Inputs: WORK_DIR/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
 recording (virtual path, format, fingerprint). The download tree is read-only; archive members are staged in --work.
 Outputs: the BIDS tree; <work>/conversion_report.json (per-recording round-trip, events and channel checks);
 <work>/forbidden_tokens.txt (pseudonymised source codes for the privacy screen, mode 600, never deposited).
@@ -34,10 +34,10 @@ VENDOR = {'shimadzu_txt': read_shimadzu_txt, 'nirskit_mat': read_nirskit_mat, 'h
 from .snirf_io import read_snirf, sanitized_copy, source_event_rows, write_snirf
 from .stage import Stager
 
-R5 = '<PATH_TO_DATA>'
-R6 = '<PATH_TO_DATA>'
-CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
-RECDIR = f'{R5}/census/measure3/rec'
+DATA_DIR = '<PATH_TO_DATA>'
+WORK_DIR = '<PATH_TO_DATA>'
+CENSUS = f'{DATA_DIR}/census/fnirs_datasets_papers.csv'
+RECDIR = f'{DATA_DIR}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
 CENSUS_WHY = {'shimadzu_txt': r'Time\(sec\)', 'hitachi_csv': r'Sampling Period', 'nirskit_mat': r'(?i)nirs_?data\.',
               'homer_mat': r'Homer'}
@@ -53,7 +53,7 @@ def load_row(cid):
 
 
 def load_plan(pid):
-    for r in csv.DictReader(open(f'{R6}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
+    for r in csv.DictReader(open(f'{WORK_DIR}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
         if r['id'] == pid:
             return r
     raise KeyError(pid)

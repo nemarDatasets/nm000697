@@ -249,8 +249,8 @@
         "config": 0.36920754611492157,
         "runtime": 0.00045467913150787354
       },
-      "slurm_jobs": {},
-      "slurm_queue": {},
+      "batch_jobs": {},
+      "batch_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",

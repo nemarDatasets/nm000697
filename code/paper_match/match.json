@@ -22,7 +22,7 @@
   "year": 2022,
   "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
   "plain_text": "text/nm000697.txt",
-  "meta": "text/<REDACTED>"
+  "meta": "text/cluster"
  },
  "association": {
   "verdict": "no-paper",
@@ -68,7 +68,7 @@
   "note": "no paper matched; name not checked automatically"
  },
  "_paperenrich": {
-  "written_by": "enrichment pipeline (paper/report match)",
+  "written_by": "metadata enrichment (paper/report match)",
   "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
   "withheld_paths": [],
   "copy_licence": "CC-BY",

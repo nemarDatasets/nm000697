@@ -172,7 +172,7 @@ sub-F091
 ```
 # mother-child pairs_child data (fNIRS)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+BIDS-NIRS (BIDS 1.10, SNIRF) conversion of a public fNIRS data release. Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -187,7 +187,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - Publication year: 2022
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
-## Contents of this copy
+## Contents
 
 - Recordings converted: 30 of 30 selected (nirs files in the release); subjects: 30; total duration: 7.741 h.
 - fNIRS recording files found by the census, by format: {'nirs': 30}. Only the nirs files were converted.
@@ -206,7 +206,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 30 of 30 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included under sourcedata/ in this dataset (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted.
 
 ## Optode positions

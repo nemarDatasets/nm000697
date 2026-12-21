@@ -592,5 +592,5 @@
  },
  "state": "measured",
  "seconds": 2.4,
- "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+ "_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
 }

@@ -1,4 +1,4 @@
-"""Shared helpers for the fNIRS dataset -> paper linking lane (papers.py). Stdlib only.
+"""Shared helpers for the fNIRS dataset -> paper linking stream (papers.py). Stdlib only.
 
 Identifier extraction from free text, name/title normalisation, author overlap, paper-version and data-paper
 detection. No network here.
@@ -11,9 +11,9 @@ import re
 import unicodedata
 from difflib import SequenceMatcher
 
-R5 = os.environ.get('R5', '<PATH_TO_DATA>')
-P = os.environ.get('PAPERS_OUT', os.path.join(R5, 'papers'))
-CENSUS = os.path.join(R5, 'census')
+DATA_DIR = os.environ.get('DATA_DIR', '<PATH_TO_DATA>')
+P = os.environ.get('PAPERS_OUT', os.path.join(DATA_DIR, 'papers'))
+CENSUS = os.path.join(DATA_DIR, 'census')
 
 # DOI prefixes of data repositories (never a paper); OSF preprint servers (10.31234 psyarxiv, 10.31219 osf
 # preprints, 10.31730 ...) are NOT here.

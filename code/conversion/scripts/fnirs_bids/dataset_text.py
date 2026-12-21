@@ -241,7 +241,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     L = []
     t = dataset_name(row, cfg, src_dd)
     L.append(f'# {t}\n')
-    L.append('Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
+    L.append('BIDS-NIRS (BIDS 1.10, SNIRF) conversion of a public fNIRS data release. '
              'It is not for publication by this deposit; please obtain and cite the original release.\n')
     if _v(row, 'description_short'):
         L.append('## Original description (repository metadata, shortened)\n')
@@ -262,7 +262,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
         L.append(f"- Publication year: {row['publication_year']}")
     lic = cfg.get('license') or row.get('licence') or 'unknown'
     L.append(f"- Licence stated by the source: {lic}" + (f" ({row['licence_url']})" if _v(row, 'licence_url') else '')
-             + ('' if known(lic) else ' (no licence stated; private copy, not for redistribution)'))
+             + ('' if known(lic) else ' (no licence stated; source release)'))
     if not cfg.get('license') and (lic == 'custom' or (known(lic) and licence(row) == 'LicenseRef-source-terms')):
         L.append('- The source uses its own terms (not an SPDX licence); dataset_description.json therefore says '
                  'LicenseRef-source-terms. Read the terms at the source before any reuse.')
@@ -274,7 +274,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
         L.append(f"- Candidate paper (census link {row['paper_link_confidence']}, not confirmed): "
                  f"doi:{row['paper_link_doi']}" + (f" ({row['paper_link_title']})" if known(row.get('paper_link_title')) else ''))
     L.append('')
-    L.append('## Contents of this copy\n')
+    L.append('## Contents\n')
     L.append(f"- Recordings converted: {report['n_ok']} of {report['n_selected']} selected ({fmt} files in the "
              f"release); subjects: {report['subjects']}; total duration: {report['hours']} h.")
     if report['formats_seen']:
@@ -378,7 +378,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
              'by counting events independently in the source.')
     nm = sum(1 for r in report['recordings'] if r.get('ok') and r.get('mne_ok'))
     L.append(f"- {nm} of {report['n_ok']} converted files open with mne.io.read_raw_snirf (MNE-Python).")
-    L.append('- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and '
+    L.append('- Original files are not included under sourcedata/ in this dataset (they keep acquisition dates and '
              'source folder names that this copy removes); they remain available from the source repository.')
     notes = sorted({n for r in report['recordings'] for n in (r.get('notes') or [])})
     if notes:

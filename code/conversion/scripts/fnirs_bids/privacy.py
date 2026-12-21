@@ -27,7 +27,7 @@ OTHER = {
 }
 TEXT_EXT = ('.json', '.tsv', '.txt', '.md', '.csv', '.bidsignore')
 # exact literals that are ours (campaign directory names, converter version strings); blanked before matching
-ALLOW_LITERALS = ('fnirs-bids-20261104', 'fnirs500-20261103')
+ALLOW_LITERALS = ('bids-nirs-release', 'nirs-catalog')
 # e-mail domains of public tool authors embedded in files we did not write
 ALLOW_EMAIL = re.compile(r'@(users\.noreply\.github\.com)$', re.I)
 

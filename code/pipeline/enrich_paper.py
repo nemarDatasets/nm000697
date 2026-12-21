@@ -1,4 +1,4 @@
-"""Open-access paper PDF for a dataset deposit (enrichment pipeline, curator 5 Nov 2026 10:52 UTC).
+"""Open-access paper PDF for a dataset deposit (metadata enrichment, curator 5 Nov 2026 10:52 UTC).
 
 For each dataset id: the top paper link of census/paper_links.csv with confidence confirmed or probable. Its OA locations
 are read from Europe PMC (REST core: license, PMCID) and OpenAlex (oa_locations: license, version, pdf_url). A PDF is
@@ -21,7 +21,7 @@ import time
 import urllib.parse
 import urllib.request
 
-UA = 'fnirs-enrich/1.0 (mailto:curator@example.org)'
+UA = 'nirs-enrich/1.0 (contact-removed)'
 ALLOWED = {'cc-by': ('CC-BY', 'https://creativecommons.org/licenses/by/4.0/', 'redistribution allowed'),
            'cc-by-sa': ('CC-BY-SA', 'https://creativecommons.org/licenses/by-sa/4.0/', 'redistribution allowed'),
            'cc0': ('CC0', 'https://creativecommons.org/publicdomain/zero/1.0/', 'redistribution allowed'),
@@ -97,7 +97,7 @@ def pmc_aws(pmcid):
 
 
 def openalex(doi):
-    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=curator@example.org')
+    txt, _, _ = get(f'https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?mailto=contact-removed')
     return json.loads(txt)
 
 
@@ -206,7 +206,7 @@ def resolve(pid, plan, links, out_dir, download=True):
                f'Source of the licence statement: {c["licence_source"]}; retrieved {d["time"]}.',
                'The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.']
         if c['licence'].startswith('cc-by-nc'):
-            lic.append('Non-commercial licence: included only because this NEMAR copy is private and non-commercial; '
+            lic.append('Non-commercial licence: included only because upstream licence is non-commercial; '
                        'remove before any public or commercial release.')
         with open(os.path.join(od, 'LICENSE.txt'), 'w') as fh:
             fh.write('\n'.join(lic) + '\n')

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Mother-child pairs: child data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children, collected as part of a study of mother-child dyads on young children's observational learning of delayed gratification. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release (repository description: \"3-year-old children's delay of gratification fNIRS\"), with 88 channels per recording at about 10.17 Hz and two wavelengths (760 and 850 nm). The upstream release does not establish which parts of the experiment each file contains, so the BIDS task label is 'unknown'. The associated article is Zhao et al. (2023), Cerebral Cortex.",
-  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with 88 channels at about 10.17 Hz. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Stimulus onsets were written to events.tsv. Optode positions were retained as stored in the source files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 young children (around 3 years old) collected during a delay-of-gratification task, forming the child portion of the mother-child dyad data. The data are raw continuous-wave intensity recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) from a public figshare release. The associated article (Zhao et al., 2023, Cerebral Cortex) examines the neurocomputational mechanisms of young children's observational learning of delayed gratification; it covers both mother-child and stranger-child pairs, whereas this deposit contains only the child recordings from the mother-child pairs. Task labels in the BIDS files are 'unknown' because the upstream source does not specify which parts of the experiment the files contain.",
+  "methods_description": "fNIRS continuous-wave recordings (88 channels, 760 and 850 nm, about 10.17 Hz) were acquired from 30 children during a delay-of-gratification paradigm. The original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and events were retained from the stimulus onsets in the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,10 @@
       "term": "observational learning"
     },
     {
-      "term": "mother-child dyads"
+      "term": "child development"
     },
     {
-      "term": "early childhood"
+      "term": "mother-child dyads"
     },
     {
       "term": "SNIRF"
@@ -65,11 +65,12 @@
     ".md",
     ".nirs",
     ".py",
+    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "46a2c36b7c9a7867c1653461ebe584a08793c0b130c1254825c1f35bec1f587c"
+  "source_hash": "e24e66a6b96debf7fe97263faa95d0d82c56a60627754e7289169e268b3e8926"
 }

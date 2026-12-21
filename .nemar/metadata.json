@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Mother-child pairs: child data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 30 young children (around 3 years old) collected during a delay-of-gratification task, forming the child portion of the mother-child dyad data. The data are raw continuous-wave intensity recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) from a public figshare release. The associated article (Zhao et al., 2023, Cerebral Cortex) examines the neurocomputational mechanisms of young children's observational learning of delayed gratification; it covers both mother-child and stranger-child pairs, whereas this deposit contains only the child recordings from the mother-child pairs. Task labels in the BIDS files are 'unknown' because the upstream source does not specify which parts of the experiment the files contain.",
-  "methods_description": "fNIRS continuous-wave recordings (88 channels, 760 and 850 nm, about 10.17 Hz) were acquired from 30 children during a delay-of-gratification paradigm. The original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, and events were retained from the stimulus onsets in the source files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 30 three-year-old children, collected as the child half of mother-child dyads. According to the source repository description and the associated article, the experiment concerned delay of gratification; the BIDS task label is 'unknown' because the files do not specify which parts of the experiment they contain. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with 88 continuous-wave intensity channels per recording at 760 and 850 nm. The data accompany a study on neurocomputational mechanisms of young children's observational learning of delayed gratification.",
+  "methods_description": "fNIRS continuous-wave raw intensity recordings (wavelengths 760 and 850 nm, 88 channels, about 10.17 Hz sampling) from 30 children. Original Homer .nirs files were converted to SNIRF 1.1 and BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,12 +65,11 @@
     ".md",
     ".nirs",
     ".py",
-    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "e24e66a6b96debf7fe97263faa95d0d82c56a60627754e7289169e268b3e8926"
+  "source_hash": "6aa6ec3b56da7f47d3c9f2ee3b2f67c0c7679fc03b3f21990e67838b6897bcd8"
 }

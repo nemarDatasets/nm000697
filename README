@@ -29,7 +29,7 @@ Zhao, Hui. "mother-child pairs_child data". https://figshare.com/articles/datase
 
 ## At a glance
 
-- 30 participant(s); 30 SNIRF recording(s); 88 channels per recording (2,640 total across 30 runs); task(s): unknown; sampling 10.1725 Hz.
+- 30 participant(s); 30 SNIRF recording(s); 88 channels per recording (2,640 total across 30 runs); task(s): unknown; sampling 10.1725 Hz (10.17 Hz).
 
 ## Contents of this copy
 
@@ -91,7 +91,7 @@ The 30 fNIRS recordings in this child subset are labeled `task-unknown` because 
 
 ## File Layout and Derivatives
 
-- `sub-F014/` through `sub-F091/` (30 participants): per-participant `nirs/` directories containing `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (88 `NIRSCWAMPLITUDE` channels per recording at 10.1725 Hz / 10.1725 Hz).
+- `sub-F014/` through `sub-F091/` (30 participants): per-participant `nirs/` directories containing `*_task-unknown_nirs.snirf`, `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json` (88 `NIRSCWAMPLITUDE` channels per recording at 10.1725 Hz (10.17 Hz) / 10.1725 Hz (10.17 Hz)).
 - `sourcedata/`: upstream `.nirs` source files, `sourcedata/README`, `sourcedata/LICENCE-source.txt`, and `sourcedata/paper/`.
 - `code/`: conversion, QC, and documentation scripts (with workstation paths and personal contact details replaced by placeholders).
 - `derivatives/neuralreport/`: 4-file automated BIDS quality-control summary (`README.md`, `dataset_description.json`, `report.html`, and `summary.json`) generated for the 30 SNIRF recordings.

@@ -1,3 +1,6 @@
+1.0.36	2026-12-25
+	- Added a concise summary of the observational delayed-gratification task procedure and fNIRS montage (16 sources, 16 detectors, 88 channels, dlPFC INS analysis) directly to README from Zhao et al. (2023).
+
 1.0.35	2026-12-25
 	- Expanded README Optode positions section with coordinate frame/units (Other, mm, 16 sources, 16 detectors) and noted that device model, cortical ROI labels, and full delay-of-gratification protocol details are described in Zhao et al. (2023, doi:10.1093/cercor/bhac484).
 

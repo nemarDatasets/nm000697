@@ -4,6 +4,10 @@ The original Homer .nirs files are not part of this copy; they are available fro
 
 In short: fNIRS of young children during a delay-of-gratification task, child recordings of mother-child dyads (Zhao 2022).
 
+## Experimental Task and fNIRS Montage
+
+In the study reported in Zhao et al. (2023, *Cerebral Cortex* 33(10):6063-6076, doi:10.1093/cercor/bhac484), 3-year-old children performed an observational learning of delayed gratification task while paired with an adult model (their mother in this mother-child subset, or an unfamiliar adult in a companion subset) in a high-uncertainty context. The experiment tested whether children relied on a simple imitation strategy or a goal-inference strategy when observing the adult model make delayed-gratification choices, linking behavioral discounting of future reward value to parent-child neural coupling. This deposit contains the child fNIRS hyperscanning recordings (30 participants, 16 sources, 16 detectors, 88 continuous-wave amplitude channels at 760 nm and 850 nm, sampled at 10.1725 Hz). The study analyzed interpersonal neural synchronization (INS) between children and adult models in the dorsolateral prefrontal cortex (dlPFC), finding stronger INS during successful learning of delayed gratification and a positive correlation with future-reward discounting. The source Homer `.nirs` files themselves do not store the acquisition device model name, per-channel ROI labels, or text descriptions mapping `condition_1` / `condition_3` stimulus columns to task phases.
+
 BIDS-NIRS (BIDS 1.10, SNIRF) conversion of a public fNIRS data release. Please cite the original release.
 
 ## Original description (repository metadata, shortened)

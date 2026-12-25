@@ -1,3 +1,6 @@
+1.0.34	2026-12-25
+	- Expanded README with exact event code counts (condition_1: 1151, condition_3: 1), source device metadata note, and the 3 signal-SD outlier recordings from code/qc/channels.json (sub-F019, sub-F066, sub-F085).
+
 1.0.33	2026-12-25
 	- Confirmed code/ cleanup (removed contact details, personal paths, user names, and __pycache__ artifacts; code/conversion/run.sh takes an input folder argument), removed sourcedata/ references, restored upstream title in Name, and kept only the quoted Beijing Normal University ethics statement in EthicsApprovals.
 

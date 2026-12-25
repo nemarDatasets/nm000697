@@ -61,7 +61,9 @@ Zhao, Hui. "mother-child pairs_child data". https://figshare.com/articles/datase
 
 ## Events
 
-- 1152 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 1,152 events across all 30 runs, one `events.tsv` per run (`duration` is `n/a` because the source Homer `.nirs` `s` matrix stores onsets only).
+- Event codes: `condition_1` (1,151 events) and `condition_3` (1 event). The source files do not store `CondNames` or text descriptions mapping these numeric stimulus columns to experimental phases; see Zhao et al. (2023) for the delay-of-gratification task procedure.
+- Acquisition device: not stated inside the source Homer `.nirs` files (16 sources, 16 detectors, 88 channels at 760 nm and 850 nm, 10.1725 Hz).
 
 ## Known gaps
 
@@ -71,7 +73,11 @@ Zhao, Hui. "mother-child pairs_child data". https://figshare.com/articles/datase
 
 - code/: the conversion code and inputs used for this conversion, run.sh to repeat it on files downloaded from the figshare record, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings. QC PNG plots are not included; they can be regenerated with the conversion code.
+- code/qc/: unit check OK; channel layout CONSISTENT, 3 signal-SD outlier recordings flagged in `code/qc/channels.json`:
+  - `sub-F019/nirs/sub-F019_task-unknown_nirs.snirf` (signal SD outlier, z = 4.71)
+  - `sub-F066/nirs/sub-F066_task-unknown_nirs.snirf` (signal SD outlier, z = -4.49)
+  - `sub-F085/nirs/sub-F085_task-unknown_nirs.snirf` (signal SD outlier, z = -4.78)
+  QC PNG plots are not included; they can be regenerated with the conversion code.
 
 ## Associated article
 

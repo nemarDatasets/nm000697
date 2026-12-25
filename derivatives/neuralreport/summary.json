@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-25T14:55:15+00:00",
   "dataset_id": "nm000697",
-  "dataset_title": "Mother-child pairs: child data (child fNIRS, delay of gratification)",
+  "dataset_title": "Mother-child pairs: child data",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

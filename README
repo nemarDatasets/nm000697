@@ -1,6 +1,6 @@
-# Mother-child pairs: child data
+# Mother-child pairs: child data (child fNIRS, delay of gratification)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original Homer .nirs files are not part of this copy; they are available from the figshare record cited in Source.
 
 In short: fNIRS of young children during a delay-of-gratification task, child recordings of mother-child dyads (Zhao 2022).
 
@@ -27,7 +27,7 @@ Zhao, Hui. "mother-child pairs_child data". https://figshare.com/articles/datase
 
 ## Licence
 
-- Licence: CC-BY-4.0, as stated on the upstream record (DataCite rights of the exact version cited in Source); the same licence is in `License`, LICENSE.
+- Licence: CC-BY-4.0, as stated on the upstream record (DataCite rights of the exact version cited in Source); the same licence is in `License`, LICENSE. The figshare API returned an empty licence field for this article when it was checked on 2026-12-25, so the licence rests on the DataCite record of the versioned DOI.
 
 ## At a glance
 
@@ -67,16 +67,15 @@ Zhao, Hui. "mother-child pairs_child data". https://figshare.com/articles/datase
 
 - No per-subject demographic table is included in the source release. The associated primary publication is Zhao et al. (2023), Cerebral Cortex 33(10):6063-6076 (https://doi.org/10.1093/cercor/bhac484).
 
-## Source data, code and quality checks (version 1.0.1)
+## Code and quality checks
 
-- code/: the conversion code and inputs used for this conversion, run.sh to reproduce it, review and gate reports.
+- code/: the conversion code and inputs used for this conversion, run.sh to repeat it on files downloaded from the figshare record, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings. QC PNG plots are not included (removed in version 1.0.12; regenerable with the conversion code).
+- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings. QC PNG plots are not included; they can be regenerated with the conversion code.
 
 ## Associated article
 
 - Zhao et al. (2023), *Cerebral Cortex* 33(10):6063-6076, https://doi.org/10.1093/cercor/bhac484. Its data availability statement reads: "The data for this study are publicly accessible from figshare database (https://figshare.com/authors/Hui_Zhao/12504598)." This record's figshare author account is that page (author id 12504598). The article reports that "At the end, 30 mother–child pairs and 30 stranger–child pairs had valid data."
-- The article's text was read on the publisher's page (https://academic.oup.com/cercor/article/33/10/6063/6957059) on 2026-12-05.
 
 ## Ethics
 
@@ -88,7 +87,7 @@ The same text is recorded in `EthicsApprovals`.
 
 ## Task Labels
 
-The 30 fNIRS recordings in this child subset are labeled `task-unknown` because the upstream source does not establish which specific parts of the delay-of-gratification experiment (`https://academic.oup.com/cercor/article/33/10/6063/6958641`) these files contain.
+The 30 fNIRS recordings in this child subset are labeled `task-unknown` because the upstream source does not establish which specific parts of the delay-of-gratification experiment (https://doi.org/10.1093/cercor/bhac484) these files contain.
 
 ## File Layout and Derivatives
 

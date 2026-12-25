@@ -1,7 +1,12 @@
-1.0.30 2026-12-25
-	- Removed dangling sourcedata/ path references from README and CHANGES after admin removal of sourcedata/.
+1.0.31	2026-12-25
+	- Added the recording type and paradigm to Name.
+	- README: corrected the article link, stated where the licence is recorded, and removed statements about files that are not in this copy.
+	- code/conversion/run.sh reads the upstream files from a folder given by the user.
+
+1.0.30	2026-12-25
+	- Removed sourcedata/ (original source files) and the references to it; no recording, channel or event file changed.
+
 1.0.29	2026-12-21
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Scrubbed remaining internal, scheduler, storage, and template strings across code/, derivatives/neuralreport/, README, and earlier source notes; restored plain release notes.
 
 1.0.28	2026-12-21

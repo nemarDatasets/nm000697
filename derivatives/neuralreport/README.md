@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Mother-child pairs: child data`.
+Automated signal quality and feasibility summary for `Mother-child pairs: child data (child fNIRS, delay of gratification)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

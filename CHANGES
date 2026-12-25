@@ -1,3 +1,6 @@
+1.0.35	2026-12-25
+	- Expanded README Optode positions section with coordinate frame/units (Other, mm, 16 sources, 16 detectors) and noted that device model, cortical ROI labels, and full delay-of-gratification protocol details are described in Zhao et al. (2023, doi:10.1093/cercor/bhac484).
+
 1.0.34	2026-12-25
 	- Expanded README with exact event code counts (condition_1: 1151, condition_3: 1), source device metadata note, and the 3 signal-SD outlier recordings from code/qc/channels.json (sub-F019, sub-F066, sub-F085).
 

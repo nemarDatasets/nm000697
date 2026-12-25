@@ -56,7 +56,8 @@ Zhao, Hui. "mother-child pairs_child data". https://figshare.com/articles/datase
 
 ## Optode positions
 
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Positions stored in the source files were kept as they are (3-D coordinates for 16 sources and 16 detectors, `NIRSCoordinateUnits`: `mm`). The coordinate frame is not stated in the source files, so `coordsystem.json` sets `NIRSCoordinateSystem` to `Other` without transforming or replacing positions with a template.
+- Cortical region labels and the acquisition device model are not recorded inside the source Homer `.nirs` files; consult the associated publication (Zhao et al., 2023, *Cerebral Cortex* 33(10):6063-6076, https://doi.org/10.1093/cercor/bhac484) for the probe montage, cortical regions covered, device model, and full delay-of-gratification experimental protocol.
 - Census position class: (b) 3D positions, subject/unstated frame.
 
 ## Events

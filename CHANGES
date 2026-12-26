@@ -1,3 +1,6 @@
+1.0.37	2026-12-26
+	- Reconciled the README opening and Task Labels sections so both consistently describe these recordings as the child subset of the delay-of-gratification study (kept as task-unknown because stimulus columns are unlabeled), and clarified that 88 channels represent 44 source-detector pairs across 2 wavelengths.
+
 1.0.36	2026-12-25
 	- Added a concise summary of the observational delayed-gratification task procedure and fNIRS montage (16 sources, 16 detectors, 88 channels, dlPFC INS analysis) directly to README from Zhao et al. (2023).
 

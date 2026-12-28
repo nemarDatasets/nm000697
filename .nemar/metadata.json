@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: child data",
-  "description": "Child fNIRS recordings from mother-child dyads performing an observational learning of delayed gratification task, converted to BIDS-NIRS (SNIRF). It contains 30 three-year-old children recorded with 16 sources and 16 detectors (88 continuous-wave channels at 760 and 850 nm). The associated study examined interpersonal neural synchronization in the dorsolateral prefrontal cortex between children and adult models, relating it to learning and to discounting of future rewards.",
-  "methods_description": "Continuous-wave fNIRS hyperscanning with 16 sources and 16 detectors (88 channels, 760 and 850 nm wavelengths) sampled at 10.1725 Hz. 3-year-old children observed an adult model (their mother) making delayed-gratification choices. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from 30 three-year-old children performing an observational learning of delayed gratification task alongside their mothers. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release. Recordings use 16 sources and 16 detectors (88 continuous-wave channels at 760 and 850 nm) over prefrontal regions. They support analyses of interpersonal neural synchronization between child and adult model and its relation to future-reward discounting.",
+  "methods_description": "Continuous-wave fNIRS hyperscanning was recorded at 10.1725 Hz with 16 sources and 16 detectors (88 channels, 760 and 850 nm). Children observed an adult model (their mother) making delayed-gratification choices in a high-uncertainty context. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "interpersonal neural synchronization"
     },
     {
-      "term": "parent-child"
+      "term": "mother-child dyads"
     },
     {
       "term": "prefrontal cortex"
@@ -73,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "96d1c8be8994a1578f1686efa04ddb2cd89644e03c8b51aa8abc2129bbf314ee"
+  "source_hash": "0b97130c2cf8482f51f8150fb3617cf0d8b3ef13a7867f926593bcaf0325de60"
 }

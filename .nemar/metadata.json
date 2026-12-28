@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mother-child pairs: child data",
-  "description": "This dataset contains fNIRS recordings from 30 three-year-old children performing an observational learning of delayed gratification task alongside their mothers. It is a BIDS-NIRS (SNIRF) conversion of a public figshare release. Recordings use 16 sources and 16 detectors (88 continuous-wave channels at 760 and 850 nm) over prefrontal regions. They support analyses of interpersonal neural synchronization between child and adult model and its relation to future-reward discounting.",
-  "methods_description": "Continuous-wave fNIRS hyperscanning was recorded at 10.1725 Hz with 16 sources and 16 detectors (88 channels, 760 and 850 nm). Children observed an adult model (their mother) making delayed-gratification choices in a high-uncertainty context. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings from 3-year-old children performing an observational learning of delayed gratification task alongside their mothers. It is the child-data subset of mother-child dyads, recorded with 16 sources and 16 detectors (88 continuous-wave channels at 760 and 850 nm) over the prefrontal cortex. The data support analyses of interpersonal neural synchronization between children and adult models and its relation to future-reward discounting. This is a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
+  "methods_description": "Continuous-wave fNIRS hyperscanning was recorded from 30 children at 10.1725 Hz using 16 sources and 16 detectors (88 channels, 760 and 850 nm). Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling. Children performed a delay-of-gratification observational learning task with their mother as the adult model.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0b97130c2cf8482f51f8150fb3617cf0d8b3ef13a7867f926593bcaf0325de60"
+  "source_hash": "624a3c1c611690bf17b854b648bda7606424192f9dfde06aeae73f38b4247b2e"
 }

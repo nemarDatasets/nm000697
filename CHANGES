@@ -1,4 +1,5 @@
 1.0.37	2026-12-26
+	- Channel tables: marked 110 channels in 23 recordings bad, dark for at least half of the recording and without a visible heartbeat. README: new section Channel quality with the rule, its limits and nine more weak channels. No recording changed.
 	- Reconciled the README opening and Task Labels sections so both consistently describe these recordings as the child subset of the delay-of-gratification study (kept as task-unknown because stimulus columns are unlabeled), and clarified that 88 channels represent 44 source-detector pairs across 2 wavelengths.
 
 1.0.36	2026-12-25

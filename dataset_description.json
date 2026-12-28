@@ -30,5 +30,6 @@
   "Version": "1.0.37",
   "EthicsApprovals": [
     "Written informed consent was obtained from the mothers of the children and the unfamiliar adults. The study protocol was approved by the Institutional Review Broad of the State Key Laboratory of Cognitive Neuroscience and Learning at Beijing Normal University."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000697"
 }
